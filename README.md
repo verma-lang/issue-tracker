@@ -6,8 +6,8 @@
 
 **Report bugs and suggest improvements for the Verma programming language and its tools.**
 
-[![NPM](https://img.shields.io/npm/v/@nawrasse/verma?color=9EB17C&label=npm)](https://www.npmjs.com/package/@nawrasse/verma)
-[![VS Code Extension](https://img.shields.io/badge/VS%20Code-Verma%20Language%20Support-9EB17C)](https://marketplace.visualstudio.com/items?itemName=nawrasse.verma-language)
+[![NPM](https://img.shields.io/npm/v/@nawrasse/verma?color=9EB17C&label=NPM)](https://www.npmjs.com/package/@nawrasse/verma)
+[![VS Code Extension](https://img.shields.io/badge/VS%20Code%20Extension-Verma%20Language%20Support-9EB17C)](https://marketplace.visualstudio.com/items?itemName=nawrasse.verma-language)
 
 [Report a bug](../../issues/new/choose) | [Suggest a feature](#suggesting-a-feature) | [Before you report](#before-you-report) | [Security and licensing](#security-and-licensing)
 
